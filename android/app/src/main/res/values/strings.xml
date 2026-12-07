@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SUPER HEXAGON</string>
+    <string name="title_activity_main">SUPER HEXAGON</string>
+    <string name="package_name">com.superhexagon.app</string>
+    <string name="custom_url_scheme">com.superhexagon.app</string>
+</resources>
